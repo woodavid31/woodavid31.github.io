@@ -45,4 +45,4 @@ Professional Activities
 ======
 
 - Reviewer, NeurIPS 2026
-- Reviewer, ICLR 2026
+- Reviewer, ICLR 2026, 2027
