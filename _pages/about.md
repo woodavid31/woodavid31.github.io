@@ -11,7 +11,6 @@ I am a first-year Ph.D. student in Computer Science and Engineering at the Unive
 
 My research interests broadly lie in **representation learning and reasoning**, with a particular focus on **integrating graph-structured knowledge and representations with large language models**.
 
-My current research focuses on understanding how recurrent Transformers can learn and reason over graph structures represented as sequences. I'm particularly interested in how iterative computation helps with structural reasoning and generalization.
 
 Selected Publications
 ======
